@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffd9e2">
+<title>Kuro's Care Guide</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%88%E2%80%8D%E2%AC%9B%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fff6f0; --card:#ffffff; --ink:#3b2f3a; --muted:#7d6b78;
+  --pink:#ffd9e2; --pink-d:#f08ba5; --peach:#ffe6d0; --mint:#d9f3e6; --mint-d:#3f9e78;
+  --sky:#dcecff; --sky-d:#4a86c9; --lav:#e9e1ff; --lav-d:#7b62c9;
+  --red:#ffe0e0; --red-d:#d8454f; --yellow:#fff2bf; --yellow-d:#b98600;
+  --r:22px; --shadow:0 6px 0 rgba(240,139,165,.18), 0 10px 24px rgba(120,80,100,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{font-family:"Nunito",ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;font-size:17px;
+  background-image:radial-gradient(circle at 12% 8%,#ffe9ef 0 90px,transparent 91px),radial-gradient(circle at 92% 30%,#e9f6ee 0 110px,transparent 111px),radial-gradient(circle at 8% 70%,#e8f0ff 0 100px,transparent 101px);
+  background-attachment:fixed;-webkit-text-size-adjust:100%}
+a{color:inherit}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px calc(48px + env(safe-area-inset-bottom))}
+
+/* header */
+header{text-align:center;padding:28px 0 8px}
+.cat{width:150px;height:auto;display:block;margin:0 auto 6px;animation:bob 3.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-5px)}}
+.eyes{animation:blink 5s infinite;transform-origin:center;transform-box:fill-box}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+h1{font-size:2rem;font-weight:900;letter-spacing:-.01em}
+h1 span{color:var(--pink-d)}
+.sub{color:var(--muted);font-weight:700}
+.tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
+.tag{background:var(--card);border-radius:99px;padding:5px 13px;font-size:.88rem;font-weight:800;box-shadow:0 2px 0 rgba(0,0,0,.05)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;margin:14px -16px 0;padding:10px 16px;background:rgba(255,246,240,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+nav ul{list-style:none;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+nav ul::-webkit-scrollbar{display:none}
+nav a{display:block;white-space:nowrap;text-decoration:none;background:var(--card);padding:8px 14px;border-radius:99px;font-weight:800;font-size:.92rem;box-shadow:0 2px 0 rgba(0,0,0,.06)}
+nav a.on{background:var(--pink-d);color:#fff}
+nav a.sos{background:var(--red);color:var(--red-d)}
+nav a.sos.on{background:var(--red-d);color:#fff}
+
+/* cards */
+section{margin-top:22px}
+h2{font-size:1.3rem;font-weight:900;margin:0 4px 10px;display:flex;align-items:center;gap:8px}
+h2 .em{font-size:1.4rem}
+.card{background:var(--card);border-radius:var(--r);padding:16px;box-shadow:var(--shadow)}
+.card + .card{margin-top:12px}
+.sub2{font-weight:700;color:var(--muted);font-size:.9rem}
+
+/* next up banner */
+#now{margin-top:14px;border-radius:var(--r);padding:14px 16px;background:var(--yellow);display:flex;gap:12px;align-items:center;box-shadow:var(--shadow);font-weight:800}
+#now .big{font-size:1.9rem}
+#now small{display:block;font-weight:700;color:#7a6200}
+
+/* must know */
+.must{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.must div{border-radius:18px;padding:12px;font-weight:800;font-size:.95rem;line-height:1.35}
+.must b{display:block;font-size:1.5rem;margin-bottom:2px}
+.m1{background:var(--red)} .m2{background:var(--peach)} .m3{background:var(--sky)} .m4{background:var(--lav)}
+.m1 em,.m2 em,.m3 em,.m4 em{display:block;font-style:normal;font-weight:700;color:var(--muted);font-size:.85rem;margin-top:2px}
+@media(max-width:380px){.must{grid-template-columns:1fr}}
+
+/* buttons */
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:800;border-radius:16px;padding:12px 14px;background:var(--mint);color:#1e6a4c;text-align:center}
+.btn.red{background:var(--red);color:var(--red-d)}
+.btn:active{transform:translateY(1px)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.who{font-weight:900;margin-top:6px}
+
+/* routines */
+.routine{position:relative;transition:box-shadow .3s}
+.routine.active{outline:3px solid var(--pink-d);outline-offset:2px}
+.time{display:inline-block;background:var(--pink);color:#b3405e;font-weight:900;padding:2px 12px;border-radius:99px;font-size:.9rem}
+.routine.night .time{background:var(--lav);color:var(--lav-d)}
+.steps{list-style:none;margin-top:10px}
+.steps li{display:flex;gap:12px;align-items:flex-start;padding:11px 8px;border-radius:14px;cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none}
+.steps li + li{border-top:2px dashed #f3e6ea}
+.box{flex:0 0 28px;height:28px;border-radius:9px;border:3px solid var(--pink-d);background:#fff;display:grid;place-items:center;color:#fff;font-weight:900;margin-top:1px;transition:.15s}
+.night .box{border-color:var(--lav-d)}
+li.done .box{background:var(--mint-d);border-color:var(--mint-d)}
+li.done .box::after{content:"✓"}
+li.done .txt{opacity:.5;text-decoration:line-through}
+.txt strong{font-weight:900}
+.flag{display:inline-block;background:var(--red);color:var(--red-d);border-radius:8px;padding:0 7px;font-size:.78rem;font-weight:900;margin-left:4px;vertical-align:1px}
+.resetnote{text-align:center;color:var(--muted);font-size:.82rem;font-weight:700;margin-top:8px}
+
+/* food */
+.cups{display:flex;gap:10px;justify-content:center;margin:12px 0}
+.cup{flex:1;max-width:150px;border:0;border-radius:20px;padding:12px 6px;background:var(--peach);font:inherit;font-weight:800;cursor:pointer;color:var(--ink);transition:.15s;-webkit-tap-highlight-color:transparent}
+.cup .ic{display:block;font-size:2rem;line-height:1.2}
+.cup small{display:block;color:var(--muted);font-weight:700;font-size:.78rem}
+.cup.used{background:#eee7ea;opacity:.7}
+.cup.used .ic{filter:grayscale(1)}
+.cup.used b::after{content:" ✓"}
+.big-num{font-size:1.1rem;text-align:center;font-weight:900}
+.warn{background:var(--red);color:var(--red-d);border-radius:14px;padding:10px 12px;font-weight:800;margin-top:10px;text-align:center}
+
+/* lists */
+ul.plain{list-style:none}
+ul.plain li{display:flex;gap:10px;padding:9px 2px}
+ul.plain li + li{border-top:2px dashed #f3e6ea}
+ul.plain .ic{flex:0 0 1.6rem;font-size:1.25rem;text-align:center}
+.callout{border-radius:16px;padding:12px 14px;font-weight:700;margin-bottom:12px}
+.callout.warn2{background:var(--yellow)}
+.dd{display:grid;gap:12px}
+.dont{background:var(--red)}
+.do{background:var(--mint)}
+.dd h3{font-size:1rem;font-weight:900;margin-bottom:4px}
+.dont h3{color:var(--red-d)} .do h3{color:#1e6a4c}
+.dd .card{box-shadow:none}
+u{text-decoration-thickness:3px;text-decoration-color:var(--pink-d);text-underline-offset:3px}
+
+footer{text-align:center;margin-top:34px;font-weight:800}
+footer .paw{font-size:2rem}
+.top{display:inline-block;margin-top:12px;font-size:.9rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <svg class="cat" viewBox="0 0 200 180" role="img" aria-label="Cute illustration of Kuro the black cat">
+    <!-- ears -->
+    <path d="M38 78 L44 14 L92 52 Z" fill="#3a3340"/>
+    <path d="M162 78 L156 14 L108 52 Z" fill="#3a3340"/>
+    <path d="M50 62 L53 33 L77 52 Z" fill="#f4a9bd"/>
+    <path d="M150 62 L147 33 L123 52 Z" fill="#f4a9bd"/>
+    <!-- head -->
+    <ellipse cx="100" cy="102" rx="70" ry="62" fill="#3a3340"/>
+    <!-- cheeks -->
+    <ellipse cx="55" cy="122" rx="14" ry="9" fill="#f4a9bd" opacity=".55"/>
+    <ellipse cx="145" cy="122" rx="14" ry="9" fill="#f4a9bd" opacity=".55"/>
+    <!-- eyes -->
+    <g class="eyes">
+      <ellipse cx="72" cy="100" rx="13" ry="15" fill="#ffd45e"/>
+      <ellipse cx="128" cy="100" rx="13" ry="15" fill="#ffd45e"/>
+      <ellipse cx="72" cy="101" rx="5" ry="11" fill="#1d1920"/>
+      <ellipse cx="128" cy="101" rx="5" ry="11" fill="#1d1920"/>
+      <circle cx="76" cy="94" r="3.5" fill="#fff"/>
+      <circle cx="132" cy="94" r="3.5" fill="#fff"/>
+    </g>
+    <!-- nose + mouth -->
+    <path d="M93 120 L107 120 L100 128 Z" fill="#f4a9bd"/>
+    <path d="M100 128 Q94 138 86 134 M100 128 Q106 138 114 134" stroke="#f4a9bd" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- whiskers -->
+    <g stroke="#cfc6d6" stroke-width="2.5" stroke-linecap="round">
+      <path d="M40 120 L8 114"/><path d="M40 129 L10 134"/>
+      <path d="M160 120 L192 114"/><path d="M160 129 L190 134"/>
+    </g>
+  </svg>
+  <h1>Kuro's <span>Care Guide</span></h1>
+  <p class="sub">American Shorthair · 13 years old · Boy</p>
+  <div class="tags">
+    <span class="tag">🩸 Diabetic</span>
+    <span class="tag">🙈 Shy</span>
+    <span class="tag">😿 Easily frightened</span>
+    <span class="tag">👂 Lump on his ear</span>
+  </div>
+</header>
+
+<nav aria-label="Sections">
+  <ul id="navlist">
+    <li><a href="#contacts" class="sos">🆘 Contacts</a></li>
+    <li><a href="#morning">🌞 Morning</a></li>
+    <li><a href="#night">🌙 Night</a></li>
+    <li><a href="#food">🍽️ Food</a></li>
+    <li><a href="#litter">🧹 Litter</a></li>
+    <li><a href="#kuro">🐾 Kuro</a></li>
+    <li><a href="#house">🏠 House</a></li>
+  </ul>
+</nav>
+
+<div id="now" aria-live="polite"><span class="big">⏰</span><div><span id="nowTitle"></span><small id="nowSub"></small></div></div>
+
+<section id="top">
+  <h2><span class="em">⭐</span>The 4 big ones</h2>
+  <div class="must">
+    <div class="m1"><b>💉</b>3 units of insulin, 9am and 9pm<em>Feed right after the shot</em></div>
+    <div class="m2"><b>🥣</b>Max 1.5 cups a day<em>Use the measuring cup</em></div>
+    <div class="m3"><b>🚪</b>Door closed. Window net on.<em>Always</em></div>
+    <div class="m4"><b>🔌</b>Stove and shower heater fully off<em>After every use</em></div>
+  </div>
+</section>
+
+<section id="contacts">
+  <h2><span class="em">🆘</span>Contacts</h2>
+  <div class="card">
+    <div class="who">General questions · WhatsApp</div>
+    <div class="row">
+      <a class="btn" href="https://wa.me/6587336004" rel="noopener">💬 8733 6004</a>
+      <a class="btn" href="https://wa.me/6586888864" rel="noopener">💬 8688 8864</a>
+    </div>
+  </div>
+  <div class="card" style="background:#fff5f5">
+    <div class="who" style="color:var(--red-d)">Emergency contacts only</div>
+    <div class="row">
+      <a class="btn red" href="tel:+6594833810">📞 Soyun Woo<br>+65 9483 3810</a>
+      <a class="btn red" href="tel:+6580402080">📞 Ahreum Kim<br>+65 8040 2080</a>
+    </div>
+  </div>
+</section>
+
+<section id="morning">
+  <div class="card routine" id="r-morning">
+    <h2 style="margin:0 0 4px"><span class="em">🌞</span>Morning routine <span class="time">9am</span></h2>
+    <p class="sub2">Tap a step to tick it off.</p>
+    <ul class="steps" data-key="m">
+      <li><span class="box"></span><span class="txt">Clean Kuro's food and water bowls daily, and refill with fresh water.</span></li>
+      <li><span class="box"></span><span class="txt"><strong>Give 3 units of insulin</strong> before or during feeding. <span class="flag">IMPORTANT</span></span></li>
+      <li><span class="box"></span><span class="txt">Feed Kuro <strong>immediately after</strong> the insulin shot with <strong>½ cup</strong> of dry food.</span></li>
+      <li><span class="box"></span><span class="txt">Offer Kuro a catnip-sprayed toy <strong>every two days</strong>. 🧶</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="night">
+  <div class="card routine night" id="r-night">
+    <h2 style="margin:0 0 4px"><span class="em">🌙</span>Night routine <span class="time">9pm</span></h2>
+    <p class="sub2">Tap a step to tick it off.</p>
+    <ul class="steps" data-key="n">
+      <li><span class="box"></span><span class="txt"><strong>Give 3 units of insulin</strong> before or during feeding. <span class="flag">IMPORTANT</span></span></li>
+      <li><span class="box"></span><span class="txt">Feed Kuro <strong>immediately after</strong> the insulin shot with <strong>½ cup</strong> of dry food.</span></li>
+      <li><span class="box"></span><span class="txt">Before bedtime or leaving the house, toss <strong>10 pieces of chicken cubes</strong> for Kuro as his daily exercise. 🍗</span></li>
+    </ul>
+  </div>
+  <p class="resetnote">Ticks are saved on this device and reset every day.</p>
+</section>
+
+<section id="food">
+  <h2><span class="em">🍽️</span>Food amount</h2>
+  <div class="card">
+    <p class="big-num">Daily allowance: 1.5 cups</p>
+    <div class="cups" id="cups">
+      <button class="cup" data-i="0"><span class="ic">🥣</span><b>Morning</b><small>½ cup</small></button>
+      <button class="cup" data-i="1"><span class="ic">🥣</span><b>Night</b><small>½ cup</small></button>
+      <button class="cup" data-i="2"><span class="ic">😺</span><b>When he asks</b><small>½ cup, in total</small></button>
+    </div>
+    <ul class="plain">
+      <li><span class="ic">☀️</span><span>During the morning and night routines, feed him <strong>½ cup each time</strong>.</span></li>
+      <li><span class="ic">😺</span><span>Use the <strong>remaining ½ cup</strong> to feed him whenever he asks for food.</span></li>
+    </ul>
+    <div class="warn">🚫 Do not exceed 1.5 cups per day. Use the provided measuring cup.</div>
+    <p class="resetnote">Tap a cup once it has been given. Resets every day.</p>
+  </div>
+</section>
+
+<section id="litter">
+  <h2><span class="em">🧹</span>Litter box</h2>
+  <div class="card">
+    <ul class="plain">
+      <li><span class="ic">🧺</span><span>Clean the litter box <strong>1 to 2 times a day</strong> and tidy the surrounding area.</span></li>
+      <li><span class="ic">🗑️</span><span>After disposing of the used bag in the rubbish chute, make sure it is <strong>properly closed</strong>, for Kuro's safety and to prevent insects.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="kuro">
+  <h2><span class="em">🐾</span>Things to note about Kuro</h2>
+  <div class="card">
+    <div class="callout warn2">💉 After insulin, <strong>monitor him closely</strong> in case of low blood sugar. Feeding him right after the shot should prevent this.</div>
+    <ul class="plain">
+      <li><span class="ic">🧼</span><span>Clean his paws with wet wipes regularly, as he sometimes steps in his urine.</span></li>
+      <li><span class="ic">📹</span><span>We have a pet camera at home, so we might be checking on Kuro sometimes.</span></li>
+      <li><span class="ic">📸</span><span>Please send us <strong>daily pictures</strong> of Kuro via WhatsApp.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="house">
+  <h2><span class="em">🏠</span>Things to note about the house</h2>
+  <div class="dd">
+    <div class="card dont">
+      <h3>🚫 Please do not</h3>
+      <ul class="plain">
+        <li><span class="ic">🪟</span><span><strong>Remove the window net at any time.</strong> You may lift it from the corner to open the window, but always make sure the magnetic net is properly secured afterward.</span></li>
+        <li><span class="ic">🧺</span><span>Use the washing machine and dryer.</span></li>
+        <li><span class="ic">🍳</span><span>Cook anything beyond <u>simple meals on the induction stove</u>.</span></li>
+      </ul>
+    </div>
+    <div class="card do">
+      <h3>✅ Please always</h3>
+      <ul class="plain">
+        <li><span class="ic">🚪</span><span>Keep the house door <strong>closed at all times</strong>.</span></li>
+        <li><span class="ic">🔌</span><span>Make sure the <u>induction stove and shower heater switches are completely turned off after use</u>, for safety reasons.</span></li>
+        <li><span class="ic">✨</span><span>Keep the kitchen clean and free of crumbs, and <strong>empty the trash bin before bed</strong> each night.</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 style="font-size:1rem;font-weight:900;margin-bottom:4px">❄️ Cooling</h3>
+      <ul class="plain">
+        <li><span class="ic">🛋️</span><span>You may use the air conditioning in the <strong>living room during the day</strong>.</span></li>
+        <li><span class="ic">🌀</span><span>At night, we kindly ask that you use the <strong>ceiling fan</strong>.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="paw">🐾</div>
+  <p>Thank you for taking care of Kuro.</p>
+  <p>Your attention to these details is greatly appreciated! 🤍</p>
+  <a class="top" href="#top">Back to the top ↑</a>
+</footer>
+
+</div>
+
+<script>
+(function(){
+  // Singapore date and time
+  function sg(){
+    var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Singapore',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()),o={};
+    p.forEach(function(x){o[x.type]=x.value});
+    return {day:o.year+'-'+o.month+'-'+o.day,h:(+o.hour)%24,m:+o.minute};
+  }
+  var KEY='kuro-state-v1';
+  function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.day===sg().day)return s}catch(e){}return {day:sg().day,steps:{},cups:{}}}
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}}
+  var state=load();
+
+  // checklists
+  document.querySelectorAll('.steps').forEach(function(ul){
+    var k=ul.dataset.key;
+    ul.querySelectorAll('li').forEach(function(li,i){
+      var id=k+i;
+      if(state.steps[id])li.classList.add('done');
+      li.setAttribute('role','checkbox');li.tabIndex=0;li.setAttribute('aria-checked',!!state.steps[id]);
+      function toggle(){
+        var on=li.classList.toggle('done');
+        li.setAttribute('aria-checked',on);
+        state.steps[id]=on;save();
+      }
+      li.addEventListener('click',toggle);
+      li.addEventListener('keydown',function(e){if(e.key===' '||e.key==='Enter'){e.preventDefault();toggle()}});
+    });
+  });
+
+  // cups
+  document.querySelectorAll('.cup').forEach(function(b){
+    var i=b.dataset.i;
+    if(state.cups[i])b.classList.add('used');
+    b.addEventListener('click',function(){
+      var on=b.classList.toggle('used');
+      state.cups[i]=on;save();
+    });
+  });
+
+  // next up banner + highlight
+  function tick(){
+    var t=sg(),mins=t.h*60+t.m,mo=9*60,ni=21*60;
+    var title,sub,emoji,active=null;
+    if(mins<mo-60){emoji='🌙';title='Next up: morning routine at 9am';sub='Insulin, then ½ cup of food.';}
+    else if(mins<mo+90){emoji='🌞';title='It is morning routine time';sub='Insulin (3 units), then feed ½ cup straight away.';active='r-morning';}
+    else if(mins<ni-60){emoji='😺';title='Next up: night routine at 9pm';sub='Insulin (3 units), then ½ cup of food.';}
+    else if(mins<ni+90){emoji='🌙';title='It is night routine time';sub='Insulin (3 units), then feed ½ cup straight away.';active='r-night';}
+    else{emoji='😴';title='All done for today. Next: morning routine at 9am';sub='Before bed: chicken cubes, trash out, switches off, door closed.';}
+    document.querySelector('#now .big').textContent=emoji;
+    document.getElementById('nowTitle').textContent=title;
+    document.getElementById('nowSub').textContent=sub;
+    document.querySelectorAll('.routine').forEach(function(r){r.classList.toggle('active',r.id===active)});
+    // new day: reset
+    if(state.day!==t.day){state={day:t.day,steps:{},cups:{}};save();location.reload()}
+  }
+  tick();setInterval(tick,60000);
+
+  // nav highlight
+  var links=[].slice.call(document.querySelectorAll('nav a'));
+  var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting){
+          links.forEach(function(a){a.classList.remove('on')});
+          var a=map[e.target.id];if(a){a.classList.add('on');a.scrollIntoView({block:'nearest',inline:'center'})}
+        }
+      });
+    },{rootMargin:'-30% 0px -60% 0px'});
+    Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)});
+  }
+})();
+</script>
+</body>
+</html>
