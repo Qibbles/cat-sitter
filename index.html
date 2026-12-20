@@ -157,7 +157,8 @@ footer .paw{font-size:2rem}
     </g>
   </svg>
   <h1>Kuro's <span>Care Guide</span></h1>
-  <p class="sub">American Shorthair · 13 years old · Boy</p>
+  <p class="sub">American Shorthair · <span id="age">17 years old</span> · Boy</p>
+  <p class="sub2" style="margin-top:2px">Born 1 August 2009</p>
   <div class="tags">
     <span class="tag">🩸 Diabetic</span>
     <span class="tag">🙈 Shy</span>
@@ -183,7 +184,7 @@ footer .paw{font-size:2rem}
 <section id="top">
   <h2><span class="em">⭐</span>The 4 big ones</h2>
   <div class="must">
-    <div class="m1"><b>💉</b>3 units of insulin, 9am and 9pm<em>Feed right after the shot</em></div>
+    <div class="m1"><b>💉</b>3 units of insulin, 8am and 8pm<em>Feed right after the shot</em></div>
     <div class="m2"><b>🥣</b>Max 1.5 cups a day<em>Use the measuring cup</em></div>
     <div class="m3"><b>🚪</b>Door closed. Window net on.<em>Always</em></div>
     <div class="m4"><b>🔌</b>Stove and shower heater fully off<em>After every use</em></div>
@@ -195,8 +196,8 @@ footer .paw{font-size:2rem}
   <div class="card">
     <div class="who">General questions · WhatsApp</div>
     <div class="row">
-      <a class="btn" href="https://wa.me/6587336004" rel="noopener">💬 8733 6004</a>
-      <a class="btn" href="https://wa.me/6586888864" rel="noopener">💬 8688 8864</a>
+      <a class="btn" href="https://wa.me/6587336004" rel="noopener">💬 Saeron<br>8733 6004</a>
+      <a class="btn" href="https://wa.me/6586888864" rel="noopener">💬 Greg<br>8688 8864</a>
     </div>
   </div>
   <div class="card" style="background:#fff5f5">
@@ -210,7 +211,7 @@ footer .paw{font-size:2rem}
 
 <section id="morning">
   <div class="card routine" id="r-morning">
-    <h2 style="margin:0 0 4px"><span class="em">🌞</span>Morning routine <span class="time">9am</span></h2>
+    <h2 style="margin:0 0 4px"><span class="em">🌞</span>Morning routine <span class="time">8am</span></h2>
     <p class="sub2">Tap a step to tick it off.</p>
     <ul class="steps" data-key="m">
       <li><span class="box"></span><span class="txt">Clean Kuro's food and water bowls daily, and refill with fresh water.</span></li>
@@ -223,7 +224,7 @@ footer .paw{font-size:2rem}
 
 <section id="night">
   <div class="card routine night" id="r-night">
-    <h2 style="margin:0 0 4px"><span class="em">🌙</span>Night routine <span class="time">9pm</span></h2>
+    <h2 style="margin:0 0 4px"><span class="em">🌙</span>Night routine <span class="time">8pm</span></h2>
     <p class="sub2">Tap a step to tick it off.</p>
     <ul class="steps" data-key="n">
       <li><span class="box"></span><span class="txt"><strong>Give 3 units of insulin</strong> before or during feeding. <span class="flag">IMPORTANT</span></span></li>
@@ -325,6 +326,9 @@ footer .paw{font-size:2rem}
   function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}}
   var state=load();
 
+  // age
+  (function(){var n=new Date(),a=n.getFullYear()-2009-((n.getMonth()<7)?1:0);document.getElementById('age').textContent=a+' years old'})();
+
   // checklists
   document.querySelectorAll('.steps').forEach(function(ul){
     var k=ul.dataset.key;
@@ -354,13 +358,13 @@ footer .paw{font-size:2rem}
 
   // next up banner + highlight
   function tick(){
-    var t=sg(),mins=t.h*60+t.m,mo=9*60,ni=21*60;
+    var t=sg(),mins=t.h*60+t.m,mo=8*60,ni=20*60;
     var title,sub,emoji,active=null;
-    if(mins<mo-60){emoji='🌙';title='Next up: morning routine at 9am';sub='Insulin, then ½ cup of food.';}
+    if(mins<mo-60){emoji='🌙';title='Next up: morning routine at 8am';sub='Insulin, then ½ cup of food.';}
     else if(mins<mo+90){emoji='🌞';title='It is morning routine time';sub='Insulin (3 units), then feed ½ cup straight away.';active='r-morning';}
-    else if(mins<ni-60){emoji='😺';title='Next up: night routine at 9pm';sub='Insulin (3 units), then ½ cup of food.';}
+    else if(mins<ni-60){emoji='😺';title='Next up: night routine at 8pm';sub='Insulin (3 units), then ½ cup of food.';}
     else if(mins<ni+90){emoji='🌙';title='It is night routine time';sub='Insulin (3 units), then feed ½ cup straight away.';active='r-night';}
-    else{emoji='😴';title='All done for today. Next: morning routine at 9am';sub='Before bed: chicken cubes, trash out, switches off, door closed.';}
+    else{emoji='😴';title='All done for today. Next: morning routine at 8am';sub='Before bed: chicken cubes, trash out, switches off, door closed.';}
     document.querySelector('#now .big').textContent=emoji;
     document.getElementById('nowTitle').textContent=title;
     document.getElementById('nowSub').textContent=sub;
