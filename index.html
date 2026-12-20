@@ -208,6 +208,11 @@ footer .paw{font-size:2rem}
       <a class="btn red" href="tel:+6580402080">📞 Ahreum Kim<br>+65 8040 2080</a>
     </div>
   </div>
+  <div class="card">
+    <div class="who">📶 Wi-Fi</div>
+    <p style="margin-top:6px">Network: <strong>ispywithmylittleeye</strong></p>
+    <p>Password: <button id="pw" type="button" style="font:inherit;font-weight:900;border:0;background:var(--yellow);border-radius:10px;padding:2px 12px;cursor:pointer" data-p="ilovecookies">Tap to show</button></p>
+  </div>
 </section>
 
 <section id="morning">
@@ -330,6 +335,8 @@ footer .paw{font-size:2rem}
 
   // age
   (function(){var n=new Date(),a=n.getFullYear()-2011-((n.getMonth()<7)?1:0);document.getElementById('age').textContent=a+' years old'})();
+
+  var pw=document.getElementById('pw');pw.addEventListener('click',function(){pw.textContent=pw.textContent==='Tap to show'?pw.dataset.p:'Tap to show'});
 
   // checklists
   document.querySelectorAll('.steps').forEach(function(ul){
