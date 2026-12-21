@@ -186,7 +186,7 @@ footer .paw{font-size:2rem}
   <h2><span class="em">⭐</span>The 4 big ones</h2>
   <div class="must">
     <div class="m1"><b>💉</b>3 units of insulin, 8am and 8pm<em>Feed right after the shot</em></div>
-    <div class="m2"><b>🥣</b>Max 1.5 cups dry food a day<em>Use the measuring cup</em></div>
+    <div class="m2"><b>🥣</b>Night: wet food + medication<em>Dry kibbles in the morning</em></div>
     <div class="m3"><b>🚪</b>Door always closed<em>Windows open only with the net closed</em></div>
     <div class="m4"><b>🔌</b>Stove and shower heater fully off<em>After every use</em></div>
   </div>
@@ -223,7 +223,7 @@ footer .paw{font-size:2rem}
       <li><span class="box"></span><span class="txt">Clean Kuro's food and water bowls daily, and refill with fresh water.</span></li>
       <li><span class="box"></span><span class="txt"><strong>Give 3 units of insulin</strong> before or during feeding. <span class="flag">IMPORTANT</span></span></li>
       <li><span class="box"></span><span class="txt">Feed Kuro <strong>immediately after</strong> the insulin shot. Mostly <strong>dry kibbles</strong>, filled up to <strong>1 cup</strong>.</span></li>
-      <li><span class="box"></span><span class="txt">Offer Kuro a catnip-sprayed toy <strong>every two days</strong>. 🧶</span></li>
+      <li><span class="box"></span><span class="txt">Play with Kuro using his toys, or give him some love and attention. 🧶💕</span></li>
     </ul>
   </div>
 </section>
@@ -236,16 +236,14 @@ footer .paw{font-size:2rem}
       <li><span class="box"></span><span class="txt"><strong>Give 3 units of insulin</strong> before or during feeding. <span class="flag">IMPORTANT</span></span></li>
       <li><span class="box"></span><span class="txt">Feed Kuro <strong>immediately after</strong> the insulin shot with <strong>½ cup of dry kibbles + 2 spoons of wet food</strong>. 🥫</span></li>
       <li><span class="box"></span><span class="txt">Sprinkle <strong>4 to 5 drops of liquid medication</strong> on the food. 💧</span></li>
-      <li><span class="box"></span><span class="txt">Before bedtime or leaving the house, toss <strong>10 pieces of chicken cubes</strong> for Kuro as his daily exercise. 🍗</span></li>
     </ul>
   </div>
   <p class="resetnote">Ticks are saved on this device and reset every day.</p>
 </section>
 
 <section id="food">
-  <h2><span class="em">🍽️</span>Food amount</h2>
+  <h2><span class="em">🍽️</span>Food</h2>
   <div class="card">
-    <p class="big-num">Daily allowance: 1.5 cups of dry kibbles</p>
     <div class="cups" id="cups">
       <button class="cup" data-i="0"><span class="ic">🥣</span><b>Morning</b><small>1 cup dry kibbles</small></button>
       <button class="cup" data-i="1"><span class="ic">🥫</span><b>Night</b><small>½ cup dry + 2 spoons wet</small></button>
@@ -255,8 +253,9 @@ footer .paw{font-size:2rem}
       <li><span class="ic">☀️</span><span><strong>Morning:</strong> mostly dry kibbles, filled up to <strong>1 cup</strong>.</span></li>
       <li><span class="ic">🌙</span><span><strong>Night:</strong> <strong>½ cup of dry kibbles + 2 spoons of wet food</strong>, with <strong>4 to 5 drops of liquid medication</strong> sprinkled on top.</span></li>
     </ul>
-    <div class="warn">🚫 Do not exceed 1.5 cups of dry kibbles per day. Use the provided measuring cup.</div>
+    <div class="warn">🥣 Please use the provided measuring cup.</div>
     <div class="callout warn2" style="margin:12px 0 0">🍽️ <strong>If Kuro is not eating well, or keeps asking for more while food is left in the bowl:</strong> gather the food in the <strong>middle of the bowl</strong> and mix in a <strong>little water</strong>. He usually eats well after this. His teeth may be bothering him.</div>
+    <div class="callout warn2" style="margin:12px 0 0">🍗 <strong>Chicken cubes:</strong> toss <strong>10 pieces</strong> for Kuro as his daily exercise. Any time of the day is fine. On weekends, an afternoon snack is best.</div>
     <p class="resetnote">Tap a meal once it has been given. Resets every day.</p>
   </div>
 </section>
@@ -375,7 +374,7 @@ footer .paw{font-size:2rem}
     else if(mins<mo+90){emoji='🌞';title='It is morning routine time';sub='Insulin (3 units), then feed 1 cup of dry kibbles straight away.';active='r-morning';}
     else if(mins<ni-60){emoji='😺';title='Next up: night routine at 8pm';sub='Insulin (3 units), then ½ cup kibbles + 2 spoons wet food + medication drops.';}
     else if(mins<ni+90){emoji='🌙';title='It is night routine time';sub='Insulin (3 units), then ½ cup kibbles + 2 spoons wet food + 4 to 5 drops of medication.';active='r-night';}
-    else{emoji='😴';title='All done for today. Next: morning routine at 8am';sub='Before bed: chicken cubes, trash out, switches off, door closed.';}
+    else{emoji='😴';title='All done for today. Next: morning routine at 8am';sub='Before bed: trash out, switches off, door closed.';}
     document.querySelector('#now .big').textContent=emoji;
     document.getElementById('nowTitle').textContent=title;
     document.getElementById('nowSub').textContent=sub;
